@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+*.git
+*.gitignore
+data/
+notebooks/
+*.ipynb
+models/*.joblib   # если не хочешь включать модель в образ (мы монтируем volume)
