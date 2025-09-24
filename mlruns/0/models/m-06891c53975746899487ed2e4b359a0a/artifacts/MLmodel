@@ -1,0 +1,22 @@
+artifact_path: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/models/m-06891c53975746899487ed2e4b359a0a/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.4.0
+model_id: m-06891c53975746899487ed2e4b359a0a
+model_size_bytes: 4099
+model_uuid: m-06891c53975746899487ed2e4b359a0a
+prompts: null
+run_id: c19ddbe746af49149da1d752bd6e37d3
+utc_time_created: '2025-09-24 08:20:02.886269'

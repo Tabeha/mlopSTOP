@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/8ae228b986964d4caf624096db17264f/artifacts
+end_time: 1758695757858
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 8ae228b986964d4caf624096db17264f
+run_name: worried-turtle-76
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758695757846
+status: 3
+tags: []
+user_id: makar

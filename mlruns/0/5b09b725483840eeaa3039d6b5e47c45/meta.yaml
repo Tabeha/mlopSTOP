@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/5b09b725483840eeaa3039d6b5e47c45/artifacts
+end_time: 1758699590034
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5b09b725483840eeaa3039d6b5e47c45
+run_name: bouncy-steed-664
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758699590027
+status: 3
+tags: []
+user_id: makar

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/c5fec990b261442cba27866623295bda/artifacts
+end_time: 1758702007351
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c5fec990b261442cba27866623295bda
+run_name: spiffy-hen-8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758702007345
+status: 3
+tags: []
+user_id: makar

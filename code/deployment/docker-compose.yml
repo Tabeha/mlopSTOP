@@ -3,7 +3,6 @@ services:
     build: ./api
     container_name: model_api
     volumes:
-      # путь относительно code/deployment -> ../../models
       - ../../models:/app/models:ro
     ports:
       - "8001:8000"

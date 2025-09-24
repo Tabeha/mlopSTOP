@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/98e2a59af88b4d678376fea62895d6b6/artifacts
+end_time: 1758702307695
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 98e2a59af88b4d678376fea62895d6b6
+run_name: luminous-skink-225
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758702307691
+status: 3
+tags: []
+user_id: makar

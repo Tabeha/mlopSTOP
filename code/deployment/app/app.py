@@ -1,4 +1,3 @@
-# app.py
 import streamlit as st
 import requests
 import os
@@ -11,7 +10,7 @@ st.title("Anxiety prediction")
 
 st.write("Подключение к API:", API_URL_BASE)
 
-# Попробуем получить список фичей
+
 try:
     resp = requests.get(FEATURES_ENDPOINT, timeout=5)
     resp.raise_for_status()
@@ -24,7 +23,6 @@ values = {}
 if feature_names:
     st.write("Введите значения признаков:")
     for fn in feature_names:
-        # простая эвристика: числовой ввод
         val = st.text_input(fn, value="")
         values[fn] = val
 else:
@@ -36,14 +34,12 @@ else:
 if st.button("Predict"):
     try:
         if feature_names and values is not None:
-            # конвертим пустые строки в None
             payload = {"named_features": {k: (v if v != "" else None) for k, v in values.items()}}
         else:
             if raw.strip():
                 import json
                 payload = {"named_features": json.loads(raw)}
             else:
-                # используем список
                 arr = [float(x.strip()) for x in raw_list.split(",") if x.strip() != ""]
                 payload = {"features": arr}
 

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/4935b0b17fec40a9b5e80e96ae59c8b2/artifacts
+end_time: 1758700144339
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 4935b0b17fec40a9b5e80e96ae59c8b2
+run_name: resilient-gull-820
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758700144332
+status: 3
+tags: []
+user_id: makar

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/401d9b14694c467a93ace4c1498a7fe4/artifacts
+end_time: 1758700663537
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 401d9b14694c467a93ace4c1498a7fe4
+run_name: gentle-hawk-854
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758700663522
+status: 3
+tags: []
+user_id: makar

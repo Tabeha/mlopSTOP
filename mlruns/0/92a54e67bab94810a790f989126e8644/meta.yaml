@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/92a54e67bab94810a790f989126e8644/artifacts
+end_time: 1758702004923
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 92a54e67bab94810a790f989126e8644
+run_name: illustrious-bat-555
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758702004917
+status: 3
+tags: []
+user_id: makar

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/f406312c344b40a1b3d1545699b1b6dd/artifacts
+end_time: 1758700212199
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f406312c344b40a1b3d1545699b1b6dd
+run_name: ambitious-bug-331
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758700212192
+status: 3
+tags: []
+user_id: makar

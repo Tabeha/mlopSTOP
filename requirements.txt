@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+joblib
+numpy
+pandas
+scikit-learn
+apache-airflow==2.7.1
+requests

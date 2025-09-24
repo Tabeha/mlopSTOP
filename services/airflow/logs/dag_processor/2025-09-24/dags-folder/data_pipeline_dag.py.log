@@ -1,0 +1,4 @@
+{"timestamp":"2025-09-24T08:25:45.414896","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/data_pipeline_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-24T08:25:46.207116","level":"info","event":"Filling up the DagBag from /home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/services/airflow/dags/data_pipeline_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-24T08:26:16.576884","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/data_pipeline_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-24T08:26:17.496828","level":"info","event":"Filling up the DagBag from /home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/services/airflow/dags/data_pipeline_dag.py","logger":"airflow.models.dagbag.DagBag"}

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/da29b27f6a90406baa40f58681e9d6be/artifacts
+end_time: 1758701410363
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: da29b27f6a90406baa40f58681e9d6be
+run_name: beautiful-finch-646
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758701410358
+status: 3
+tags: []
+user_id: makar

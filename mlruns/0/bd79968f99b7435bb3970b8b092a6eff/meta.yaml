@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/bd79968f99b7435bb3970b8b092a6eff/artifacts
+end_time: 1758700518222
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: bd79968f99b7435bb3970b8b092a6eff
+run_name: placid-snake-623
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758700518213
+status: 3
+tags: []
+user_id: makar

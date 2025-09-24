@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/1d8ea807ff2f404781f490829382c106/artifacts
+end_time: 1758700974921
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 1d8ea807ff2f404781f490829382c106
+run_name: tasteful-whale-204
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758700974904
+status: 3
+tags: []
+user_id: makar

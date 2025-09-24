@@ -1,0 +1,10 @@
+artifact_location: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/models/m-aecb059f7f74456cb308152f92b51ddc/artifacts
+creation_timestamp: 1758700141120
+experiment_id: '0'
+last_updated_timestamp: 1758700144325
+model_id: m-aecb059f7f74456cb308152f92b51ddc
+model_type: null
+name: sklearn_pipeline
+source_run_id: f2a6ecb54b5f48bd9bf90ea52607bc2b
+status: 2
+status_message: null

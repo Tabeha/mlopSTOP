@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/214cd8803bde49fa8aee8ee1c739befd/artifacts
+end_time: 1758701070876
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 214cd8803bde49fa8aee8ee1c739befd
+run_name: defiant-cat-754
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758701070858
+status: 3
+tags: []
+user_id: makar

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/ffa4d8b78f7f4440b95851b29994e4f5/artifacts
+end_time: 1758699483524
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ffa4d8b78f7f4440b95851b29994e4f5
+run_name: adorable-toad-971
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758699483517
+status: 3
+tags: []
+user_id: makar

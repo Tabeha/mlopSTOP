@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/74a7dbb1bbb447d2a4e5211066662f37/artifacts
+end_time: 1758700536981
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 74a7dbb1bbb447d2a4e5211066662f37
+run_name: ridge_20250924T075528Z
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758700528963
+status: 3
+tags: []
+user_id: makar

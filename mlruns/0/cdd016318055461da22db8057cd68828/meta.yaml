@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/cdd016318055461da22db8057cd68828/artifacts
+end_time: 1758699185104
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: cdd016318055461da22db8057cd68828
+run_name: clean-rook-314
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758699185097
+status: 3
+tags: []
+user_id: makar

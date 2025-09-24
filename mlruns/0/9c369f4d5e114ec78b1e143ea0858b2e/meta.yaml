@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/9c369f4d5e114ec78b1e143ea0858b2e/artifacts
+end_time: 1758700300318
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9c369f4d5e114ec78b1e143ea0858b2e
+run_name: bright-auk-387
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758700300307
+status: 3
+tags: []
+user_id: makar

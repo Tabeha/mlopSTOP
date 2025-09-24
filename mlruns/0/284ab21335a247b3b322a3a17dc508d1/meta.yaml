@@ -1,0 +1,14 @@
+artifact_uri: file:///home/makar/Documents/inno/DMLDL/Ass1/mlopSTOP/mlruns/0/284ab21335a247b3b322a3a17dc508d1/artifacts
+end_time: 1758701162321
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 284ab21335a247b3b322a3a17dc508d1
+run_name: dashing-moose-502
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758701162316
+status: 3
+tags: []
+user_id: makar
